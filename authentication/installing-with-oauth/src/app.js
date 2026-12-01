@@ -79,8 +79,6 @@ export function createApp() {
             res.status(400).send("Missing, invalid, or expired tenant cookie");
             return false;
           }
-          // Keep the validated value for afterInstallation. Re-reading the
-          // cookie after the token exchange would lose it if it expires.
           res.locals.tenant = tenant;
           return true;
         },
