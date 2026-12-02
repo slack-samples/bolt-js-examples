@@ -17,7 +17,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.8",
     "@slack/cli-hooks": "^2.0.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.7",
     "nock": "^15.0.6",
     "typescript": "^7.0.2"
   }
