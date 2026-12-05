@@ -9,7 +9,6 @@ const client = new WebClient(token);
 // Call the entity.presentComments method
 const response = await client.entity.presentComments({
   comments: [
-    // comment from an authenticated Slack user
     {
       sender: {
         user_id: "U123456789",
@@ -35,7 +34,6 @@ const response = await client.entity.presentComments({
       ],
       latest_reply_ts: 1741165000,
       last_edit_ts: 1741164300,
-      // comment with blocks
       comment: {
         blocks: {
           type: "rich_text",
@@ -53,13 +51,12 @@ const response = await client.entity.presentComments({
         },
       },
     },
-    // example comment from a user who is not an authenticated Slack user
     {
       sender: {
         text: "UserFirstName UserLastName",
         icon: {
           alt_text: "Summary of image's content",
-          url: "...", // publicly-accessible URL to an image
+          url: "...",
         },
         url: "your.app/user/userId",
         email: "firstname.lastname@domain.com",
@@ -67,8 +64,7 @@ const response = await client.entity.presentComments({
       timestamp: 1741164358,
       id: "comment-unique-id-002",
       url: "your.app/item/1/comment/2",
-      thread_root_id: "comment-unique-id-001", // this is a reply to comment-001
-      // comment with plain text
+      thread_root_id: "comment-unique-id-001",
       comment: {
         value: "Plain text comment",
         format: "markdown",
