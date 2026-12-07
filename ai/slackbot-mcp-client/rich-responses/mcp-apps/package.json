@@ -13,7 +13,7 @@
     "@modelcontextprotocol/ext-apps": "^2.0.4",
     "@modelcontextprotocol/node": "^2.1.2",
     "@modelcontextprotocol/server": "^2.4.0",
-    "@slack/bolt": "^5.1.0",
+    "@slack/bolt": "^5.2.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
