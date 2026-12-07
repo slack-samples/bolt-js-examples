@@ -54,6 +54,10 @@ $ slack run chat-post-message.js  # Make the request
 
 - **[blocks.validate](https://docs.slack.dev/reference/methods/blocks.validate)**: Validates blocks, messages, and views Block Kit JSON payloads. [Implementation](./src/blocks/blocks-validate.js).
 
+### bookmarks
+
+- **[bookmarks.add](https://docs.slack.dev/reference/methods/bookmarks.add)**: Add bookmark to a channel. [Implementation](./src/bookmarks/bookmarks-add.js).
+
 ### canvases
 
 - **[canvases.create](https://docs.slack.dev/reference/methods/canvases.create)**: Create canvas for a user. [Implementation](./src/canvases/canvases-create.js).
