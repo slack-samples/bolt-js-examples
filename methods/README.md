@@ -57,6 +57,7 @@ $ slack run chat-post-message.js  # Make the request
 ### bookmarks
 
 - **[bookmarks.add](https://docs.slack.dev/reference/methods/bookmarks.add)**: Add bookmark to a channel. [Implementation](./src/bookmarks/bookmarks-add.js).
+- **[bookmarks.edit](https://docs.slack.dev/reference/methods/bookmarks.edit)**: Edit bookmark. [Implementation](./src/bookmarks/bookmarks-edit.js).
 
 ### canvases
 
