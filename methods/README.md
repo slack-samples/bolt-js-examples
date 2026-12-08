@@ -59,6 +59,7 @@ $ slack run chat-post-message.js  # Make the request
 - **[bookmarks.add](https://docs.slack.dev/reference/methods/bookmarks.add)**: Add bookmark to a channel. [Implementation](./src/bookmarks/bookmarks-add.js).
 - **[bookmarks.edit](https://docs.slack.dev/reference/methods/bookmarks.edit)**: Edit bookmark. [Implementation](./src/bookmarks/bookmarks-edit.js).
 - **[bookmarks.list](https://docs.slack.dev/reference/methods/bookmarks.list)**: List bookmark for the channel. [Implementation](./src/bookmarks/bookmarks-list.js).
+- **[bookmarks.remove](https://docs.slack.dev/reference/methods/bookmarks.remove)**: Remove bookmark from the channel. [Implementation](./src/bookmarks/bookmarks-remove.js).
 
 ### canvases
 
