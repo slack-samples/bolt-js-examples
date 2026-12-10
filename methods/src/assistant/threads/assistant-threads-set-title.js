@@ -8,9 +8,9 @@ const client = new WebClient(token);
 
 // Call the assistant.threads.setTitle method
 const response = await client.assistant.threads.setTitle({
+  title: "Holidays this year",
   channel_id: "D324567865",
   thread_ts: "1786543.345678",
-  title: "Holidays this year",
 });
 
 // Inspect the response
