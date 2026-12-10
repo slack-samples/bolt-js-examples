@@ -50,6 +50,7 @@ $ slack run chat-post-message.js  # Make the request
 - **[assistant.search.context](https://docs.slack.dev/reference/methods/assistant.search.context)**: Searches messages, files, channels and users across your Slack organization. [Implementation](./src/assistant/search/assistant-search-context.js).
 - **[assistant.search.info](https://docs.slack.dev/reference/methods/assistant.search.info)**: Returns search capabilities on a given team. [Implementation](./src/assistant/search/assistant-search-info.js).
 - **[assistant.threads.setStatus](https://docs.slack.dev/reference/methods/assistant.threads.setStatus)**: Set the status for an AI assistant thread. [Implementation](./src/assistant/threads/assistant-threads-set-status.js).
+- **[assistant.threads.setTitle](https://docs.slack.dev/reference/methods/assistant.threads.setTitle)**: Set the title for the given assistant thread. [Implementation](./src/assistant/threads/assistant-threads-set-title.js).
 
 ### blocks
 
