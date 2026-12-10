@@ -82,6 +82,7 @@ $ slack run chat-post-message.js  # Make the request
 
 ### oauth
 
+- **[oauth.v2.access](https://docs.slack.dev/reference/methods/oauth.v2.access)**: Exchanges a temporary OAuth verifier code for an access token. [Implementation](./src/oauth/v2/oauth-v2-access.js).
 - **[oauth.v2.user.access](https://docs.slack.dev/reference/methods/oauth.v2.user.access)**: Exchanges a temporary OAuth verifier code for a user access token. [Implementation](./src/oauth/v2/user/oauth-v2-user-access.js).
 
 ### slackbot
