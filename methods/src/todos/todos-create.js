@@ -8,7 +8,6 @@ const client = new WebClient(token);
 
 // Call the todos.create method
 const response = await client.todos.create({
-  date_due: 1753142400,
   channel_id: "C0123456789",
   message_ts: "1752969600.000200",
 });
