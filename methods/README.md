@@ -104,6 +104,7 @@ $ slack run chat-post-message.js  # Make the request
 - **[slackbot.skills.library.remove](https://docs.slack.dev/reference/methods/slackbot.skills.library.remove)**: Turns a skill off in the caller's personal library. [Implementation](./src/slackbot/skills/library/slackbot-skills-library-remove.js).
 - **[slackbot.skills.list](https://docs.slack.dev/reference/methods/slackbot.skills.list)**: Lists Slackbot skills from the caller's point of view. Instructions are not included. [Implementation](./src/slackbot/skills/slackbot-skills-list.js).
 - **[slackbot.skills.update](https://docs.slack.dev/reference/methods/slackbot.skills.update)**: Changes a Slackbot skill's instructions or metadata. Only the inputs you send are changed; a call that changes nothing succeeds without writing. [Implementation](./src/slackbot/skills/slackbot-skills-update.js).
+- **[slackbot.traces.list](https://docs.slack.dev/reference/methods/slackbot.traces.list)**: List Slackbot traces in this org as OTLP JSON, oldest first. Only the last 30 days are kept. Traces are loaded once a day, so a trace can take up to a day to show up. When pulling on a schedule, leave a gap of a day or more between `until` and now. [Implementation](./src/slackbot/traces/slackbot-traces-list.js).
 
 ### todos
 
