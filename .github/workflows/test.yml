@@ -6,7 +6,7 @@ on:
   pull_request:
 jobs:
   test:
-    name: "node@node24"
+    name: "node@node26"
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -25,9 +25,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Install Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "24"
+          node-version: "26"
       - name: Run tests
         shell: bash
         run: |
@@ -38,3 +38,5 @@ jobs:
           npm run lint
           npm run check
           npm test --if-present
+      - name: Lint the root
+        run: ${{ matrix.showcase }}/node_modules/.bin/biome check .
