@@ -8,8 +8,8 @@ const client = new WebClient(token);
 
 // Call the slackbot.feedback.list method
 const response = await client.slackbot.feedback.list({
-  since: 1790985600,
-  until: 1791244800,
+  since: Math.floor(Date.now() / 1000) - 7 * 24 * 60 * 60,
+  until: Math.floor(Date.now() / 1000),
 });
 
 // Inspect the response
