@@ -63,7 +63,9 @@ Read the [docs](https://docs.slack.dev/block-kit/) to learn concepts behind thes
 - **[URL source](https://docs.slack.dev/reference/block-kit/block-elements/url-source-element)**: Displays a URL source for referencing within a task card block. [Implementation](./src/elements/url_source.js).
 - **[User](https://docs.slack.dev/reference/block-kit/block-elements/user-element)**: Renders as a mention of a user. [Implementation](./src/elements/user.js).
 - **[Usergroup](https://docs.slack.dev/reference/block-kit/block-elements/usergroup-element)**: Renders as a mention of a user group. [Implementation](./src/elements/usergroup.js).
+- **[Work object mention](https://docs.slack.dev/reference/block-kit/block-elements/work-object-mention-element)**: Renders as a Work Object reference. [Implementation](./src/elements/work_object_mention.js).
 - **[Workflow button](https://docs.slack.dev/reference/block-kit/block-elements/workflow-button-element)**: Allows users to run a link trigger with customizable inputs. [Implementation](./src/elements/workflow_button.js).
+- **[Workflow mention](https://docs.slack.dev/reference/block-kit/block-elements/workflow-mention-element)**: Renders as a link to a workflow. [Implementation](./src/elements/workflow_mention.js).
 
 ### Composition objects
 
