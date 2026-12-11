@@ -190,7 +190,7 @@ export function example04() {
       type: "line",
       series: [
         {
-          name: "Dunder Mifflin Infinity Website",
+          name: "Infinity Website",
           data: [
             {
               label: "Week 1",
@@ -215,7 +215,7 @@ export function example04() {
           ],
         },
         {
-          name: "Dunder Mifflin In-store",
+          name: "In-store",
           data: [
             {
               label: "Week 1",
