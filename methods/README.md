@@ -87,6 +87,7 @@ $ slack run chat-post-message.js  # Make the request
 
 ### slackbot
 
+- **[slackbot.feedback.list](https://docs.slack.dev/reference/methods/slackbot.feedback.list)**: List the feedback people gave Slackbot in this org, newest first. Only the last 30 days are kept. [Implementation](./src/slackbot/feedback/slackbot-feedback-list.js).
 - **[slackbot.skillSets.create](https://docs.slack.dev/reference/methods/slackbot.skillSets.create)**: Creates an empty, private Slackbot skill set and attempts to add it to the caller's library. [Implementation](./src/slackbot/skillSets/slackbot-skill-sets-create.js).
 - **[slackbot.skillSets.delete](https://docs.slack.dev/reference/methods/slackbot.skillSets.delete)**: Deletes a Slackbot skill set. The skills in it, and their library entries, are kept. [Implementation](./src/slackbot/skillSets/slackbot-skill-sets-delete.js).
 - **[slackbot.skillSets.info](https://docs.slack.dev/reference/methods/slackbot.skillSets.info)**: Returns one Slackbot skill set and the skills in it, in display order. [Implementation](./src/slackbot/skillSets/slackbot-skill-sets-info.js).
