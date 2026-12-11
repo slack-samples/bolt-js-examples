@@ -7,9 +7,11 @@ const token = process.env.SLACK_TOKEN;
 const client = new WebClient(token);
 
 // Call the slackbot.traces.list method
+const day = 24 * 60 * 60;
+const until = Math.floor(Date.now() / 1000) - day;
 const response = await client.slackbot.traces.list({
-  since: 1790985600,
-  until: 1791244800,
+  since: until - 7 * day,
+  until,
 });
 
 // Inspect the response
