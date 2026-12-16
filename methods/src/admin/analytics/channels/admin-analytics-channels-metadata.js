@@ -11,7 +11,6 @@ const response = await client.admin.analytics.channels.metadata({
   team_id: "T1234567890",
   privacy: "all",
   query: "launch",
-  cursor: "Y2hhbm5lbHNfbWV0YWRhdGE6QW9JSUtqWTA=",
 });
 
 // Inspect the response
