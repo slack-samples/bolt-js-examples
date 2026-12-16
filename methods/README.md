@@ -136,3 +136,7 @@ $ slack run chat-post-message.js  # Make the request
 - **[todos.create](https://docs.slack.dev/reference/methods/todos.create)**: Creates a to-do for the calling user, either a free-text to-do or one sourced from a Slack message. [Implementation](./src/todos/todos-create.js).
 - **[todos.list](https://docs.slack.dev/reference/methods/todos.list)**: Returns the user's to-dos, including messages and files they've saved to act on, manually created to-dos, and Salesforce task to-dos. [Implementation](./src/todos/todos-list.js).
 - **[todos.update](https://docs.slack.dev/reference/methods/todos.update)**: Updates one of the user's to-dos: mark it complete, reschedule it, snooze it, or retitle a manual to-do. A Salesforce task to-do can only be snoozed or woken with this method. [Implementation](./src/todos/todos-update.js).
+
+### workflows
+
+- **[workflows.triggers.permissions.add](https://docs.slack.dev/reference/methods/workflows.triggers.permissions.add)**: Allows users to run a trigger that has its permission type set to named_entities. [Implementation](./src/workflows/triggers/permissions/workflows-triggers-permissions-add.js).
