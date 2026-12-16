@@ -18,6 +18,7 @@ $ slack run chat-post-message.js  # Make the request
 
 ### admin
 
+- **[admin.analytics.channels.activity](https://docs.slack.dev/reference/methods/admin.analytics.channels.activity)**: Retrieves activity metrics for each channel of an organization or workspace for one day. Returns the same metrics as the channel analytics dashboard, sorted by channel ID. [Implementation](./src/admin/analytics/channels/admin-analytics-channels-activity.js).
 - **[admin.apps.mcp.servers.list](https://docs.slack.dev/reference/methods/admin.apps.mcp.servers.list)**: List third-party app MCP servers approved for an organization. [Implementation](./src/admin/apps/mcp/servers/admin-apps-mcp-servers-list.js).
 - **[admin.apps.mcp.servers.permissions.list](https://docs.slack.dev/reference/methods/admin.apps.mcp.servers.permissions.list)**: List MCP servers for an app with their access control permissions. [Implementation](./src/admin/apps/mcp/servers/permissions/admin-apps-mcp-servers-permissions-list.js).
 - **[admin.apps.mcp.servers.permissions.set](https://docs.slack.dev/reference/methods/admin.apps.mcp.servers.permissions.set)**: Set the access control permission for who can use an MCP server. [Implementation](./src/admin/apps/mcp/servers/permissions/admin-apps-mcp-servers-permissions-set.js).
