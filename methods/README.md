@@ -97,6 +97,7 @@ $ slack run chat-post-message.js  # Make the request
 ### functions
 
 - **[functions.distributions.permissions.add](https://docs.slack.dev/reference/methods/functions.distributions.permissions.add)**: Grant users access to a custom slack function if its permission_type is set to named_entities. [Implementation](./src/functions/distributions/permissions/functions-distributions-permissions-add.js).
+- **[functions.distributions.permissions.list](https://docs.slack.dev/reference/methods/functions.distributions.permissions.list)**: List the access type of a custom slack function and include the users, team or org ids with access if its permission_type is set to named_entities. [Implementation](./src/functions/distributions/permissions/functions-distributions-permissions-list.js).
 - **[functions.workflows.steps.list](https://docs.slack.dev/reference/methods/functions.workflows.steps.list)**: List the steps of a specific function of a workflow's versions. [Implementation](./src/functions/workflows/steps/functions-workflows-steps-list.js).
 - **[functions.workflows.steps.responses.export](https://docs.slack.dev/reference/methods/functions.workflows.steps.responses.export)**: Download form responses of a workflow. [Implementation](./src/functions/workflows/steps/responses/functions-workflows-steps-responses-export.js).
 
