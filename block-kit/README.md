@@ -40,6 +40,7 @@ Read the [docs](https://docs.slack.dev/block-kit/) to learn concepts behind thes
 - **[Canvas message unfurl](https://docs.slack.dev/reference/block-kit/block-elements/canvas-message-unfurl-element)**: Renders as an inline preview of a message inside a canvas message. [Implementation](./src/elements/canvas_message_unfurl.js).
 - **[Canvas user mention](https://docs.slack.dev/reference/block-kit/block-elements/canvas-user-mention-element)**: Renders as a user mention in canvas content. [Implementation](./src/elements/canvas_user_mention.js).
 - **[Channel](https://docs.slack.dev/reference/block-kit/block-elements/channel-element)**: Renders as a mention of a channel. [Implementation](./src/elements/channel.js).
+- **[Citation](https://docs.slack.dev/reference/block-kit/block-elements/citation-element)**: Renders as an AI citation (file, external, web, message, or memory). [Implementation](./src/elements/citation.js).
 - **[Color](https://docs.slack.dev/reference/block-kit/block-elements/color-element)**: Displays a color swatch from a hex value. [Implementation](./src/elements/color.js).
 - **[Date](https://docs.slack.dev/reference/block-kit/block-elements/date-element)**: Displays a formatted, localized date. [Implementation](./src/elements/date.js).
 - **[Date picker](https://docs.slack.dev/reference/block-kit/block-elements/date-picker-element)**: Allows users to select a date from a calendar style UI. [Implementation](./src/elements/date_picker.js).
@@ -47,10 +48,12 @@ Read the [docs](https://docs.slack.dev/block-kit/) to learn concepts behind thes
 - **[Email input](https://docs.slack.dev/reference/block-kit/block-elements/email-input-element)**: Allows user to enter an email into a single-line field. [Implementation](./src/elements/email_input.js).
 - **[Emoji](https://docs.slack.dev/reference/block-kit/block-elements/emoji-element)**: Displays an emoji. [Implementation](./src/elements/emoji.js).
 - **[Feedback buttons](https://docs.slack.dev/reference/block-kit/block-elements/feedback-buttons-element)**: Buttons to indicate positive or negative feedback. [Implementation](./src/elements/feedback_buttons.js).
+- **[File](https://docs.slack.dev/reference/block-kit/block-elements/file-element)**: Renders as a link to a Slack file. [Implementation](./src/elements/file.js).
 - **[File input](https://docs.slack.dev/reference/block-kit/block-elements/file-input-element)**: Allows user to upload files. [Implementation](./src/elements/file_input.js).
 - **[Icon button](https://docs.slack.dev/reference/block-kit/block-elements/icon-button-element)**: An icon button to perform actions. [Implementation](./src/elements/icon_button.js).
 - **[Image](https://docs.slack.dev/reference/block-kit/block-elements/image-element)**: Displays an image as part of a larger block of content. [Implementation](./src/elements/image.js).
 - **[Link](https://docs.slack.dev/reference/block-kit/block-elements/link-element)**: Displays a hyperlink. [Implementation](./src/elements/link.js).
+- **[List record](https://docs.slack.dev/reference/block-kit/block-elements/list-record-element)**: Renders as a link to a Slack list record. [Implementation](./src/elements/list_record.js).
 - **[Message mention](https://docs.slack.dev/reference/block-kit/block-elements/message-mention-element)**: Renders as a link to a Slack message. [Implementation](./src/elements/message_mention.js).
 - **[Multi-select menu](https://docs.slack.dev/reference/block-kit/block-elements/multi-select-menu-element)**: Allows users to select multiple items from a list of options. [Implementation](./src/elements/multi_select_menu.js).
 - **[Number input](https://docs.slack.dev/reference/block-kit/block-elements/number-input-element)**: Allows user to enter a number into a single-line field. [Implementation](./src/elements/number_input.js).
@@ -62,7 +65,9 @@ Read the [docs](https://docs.slack.dev/block-kit/) to learn concepts behind thes
 - **[Rich text preformatted](https://docs.slack.dev/reference/block-kit/block-elements/rich-text-preformatted-element)**: Displays a preformatted rich text element. [Implementation](./src/elements/rich_text_preformatted.js).
 - **[Rich text quote](https://docs.slack.dev/reference/block-kit/block-elements/rich-text-quote-element)**: Displays a rich text quote block. [Implementation](./src/elements/rich_text_quote.js).
 - **[Rich text section](https://docs.slack.dev/reference/block-kit/block-elements/rich-text-section-element)**: A section element that holds rich text elements. [Implementation](./src/elements/rich_text_section.js).
+- **[Salesforce data field](https://docs.slack.dev/reference/block-kit/block-elements/salesforce-data-field-element)**: Renders as a Salesforce data field reference. [Implementation](./src/elements/salesforce_data_field.js).
 - **[Select menu](https://docs.slack.dev/reference/block-kit/block-elements/select-menu-element)**: Allows users to choose an option from a drop down menu. [Implementation](./src/elements/select_menu.js).
+- **[Tag](https://docs.slack.dev/reference/block-kit/block-elements/tag-element)**: Renders as a colored tag or pill. [Implementation](./src/elements/tag.js).
 - **[Team](https://docs.slack.dev/reference/block-kit/block-elements/team-element)**: Renders as a mention of a workspace or team. [Implementation](./src/elements/team.js).
 - **[Text](https://docs.slack.dev/reference/block-kit/block-elements/text-element)**: Displays text, optionally with styling. [Implementation](./src/elements/text.js).
 - **[Time picker](https://docs.slack.dev/reference/block-kit/block-elements/time-picker-element)**: Allows users to enter numerical data into a single-line field. [Implementation](./src/elements/time_picker.js).
