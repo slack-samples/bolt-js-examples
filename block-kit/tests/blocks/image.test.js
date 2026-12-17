@@ -9,11 +9,11 @@ describe("image", () => {
       type: "image",
       title: {
         type: "plain_text",
-        text: "Please enjoy this photo of a kitten",
+        text: "Please enjoy this photo of a puppy",
       },
       block_id: "image4",
-      image_url: "http://placekitten.com/500/500",
-      alt_text: "An incredibly cute kitten.",
+      image_url: "https://docs.slack.dev/img/logos/oslo.png",
+      alt_text: "A black and tan puppy against a blue background.",
     };
     assert.deepStrictEqual(block, expected);
   });
@@ -45,7 +45,7 @@ describe("image", () => {
       },
       block_id: "image4",
       slack_file: {
-        id: "F0123456",
+        id: "F0123456789",
       },
       alt_text: "An incredibly cute kitten.",
     };
