@@ -13,6 +13,7 @@
       "!ai/slackbot-mcp-client/no-auth",
       "!ai/slackbot-mcp-client/rich-responses/mcp-apps",
       "!ai/slackbot-mcp-client/slack-identity",
+      "!authentication/standardized-auth",
       "!block-kit",
       "!methods"
     ]
