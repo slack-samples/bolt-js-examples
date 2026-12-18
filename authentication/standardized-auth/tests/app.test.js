@@ -1,6 +1,6 @@
 import * as assert from "node:assert";
 import { afterEach, beforeEach, describe, it, mock } from "node:test";
-import { app } from "../app.js";
+import { app } from "../src/app.js";
 import * as connections from "../src/connections.js";
 import { calls, TempConnections } from "./helpers.js";
 

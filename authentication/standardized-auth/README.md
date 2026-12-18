@@ -6,7 +6,7 @@ Read the docs: https://docs.slack.dev/authentication/standardized-auth
 
 ## How it works
 
-Acme runs over Socket Mode and keeps every connection in a local JSON file ([`src/connections.js`](./src/connections.js)): a user is connected when their Slack user ID is in it. The provider object and the App Home view live in [`src/acme.js`](./src/acme.js), and every listener and Slack API call lives in [`app.js`](./app.js).
+Acme runs over Socket Mode and keeps every connection in a local JSON file ([`src/connections.js`](./src/connections.js)): a user is connected when their Slack user ID is in it. The provider object and the App Home view live in [`src/acme.js`](./src/acme.js), and every listener and Slack API call lives in [`src/app.js`](./src/app.js).
 
 - **Connect** connects the Slack user who clicked it, with their user ID as the connected identity. It reports the connection with `apps.user.connection.requestAuth` and refreshes App Home.
 - **Connect** or **Manage** on the app's profile sends the `user_connection` event, and Acme answers within 3 seconds by opening the connection modal with `apps.user.connection.requestAuth` and the event's `trigger_id`.
@@ -18,7 +18,7 @@ Connecting in one click stands in for your service's real login. Slack requires 
 
 ## Setup
 
-Everything arrives over Socket Mode, so the app needs no public URL. The manifest subscribes to the `user_connection` and `user_connection_status_requested` events, which every app with `features.user_connections` needs. Use a Slack CLI newer than v4.10.0: older versions don't send `features.user_connections` with the manifest. Use Node.js 24.2 or newer: `app.js` starts the app only when `import.meta.main` is true, and older versions exit without connecting.
+Everything arrives over Socket Mode, so the app needs no public URL. The manifest subscribes to the `user_connection` and `user_connection_status_requested` events, which every app with `features.user_connections` needs. Use a Slack CLI newer than v4.10.0: older versions don't send `features.user_connections` with the manifest.
 
 ```sh
 $ slack run
