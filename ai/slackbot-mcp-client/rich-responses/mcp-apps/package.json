@@ -9,18 +9,18 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@modelcontextprotocol/client": "^2.4.0",
-    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/client": "^2.5.0",
+    "@modelcontextprotocol/ext-apps": "^2.1.0",
     "@modelcontextprotocol/node": "^2.1.2",
-    "@modelcontextprotocol/server": "^2.4.0",
-    "@slack/bolt": "^5.1.0",
+    "@modelcontextprotocol/server": "^2.5.0",
+    "@slack/bolt": "^5.2.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
+    "@biomejs/biome": "^2.6.10",
     "@slack/cli-hooks": "^2.0.0",
-    "@types/node": "^24.19.2",
-    "nock": "^15.0.5",
+    "@types/node": "^26.6.12",
+    "nock": "^15.0.7",
     "typescript": "^7.0.2"
   }
 }

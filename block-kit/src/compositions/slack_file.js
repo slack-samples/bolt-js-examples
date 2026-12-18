@@ -45,7 +45,7 @@ export function example02() {
     },
     block_id: "image4",
     slack_file: {
-      id: "F0123456",
+      id: "F0123456789",
     },
     alt_text: "An incredibly cute kitten.",
   };
