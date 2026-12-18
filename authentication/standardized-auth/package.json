@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@slack/bolt": "^5.1.0",
-    "@slack/types": "^3.3.0",
+    "@slack/types": "^3.6.0",
     "@slack/web-api": "^8.3.0"
   },
   "devDependencies": {
