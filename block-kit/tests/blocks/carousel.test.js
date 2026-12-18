@@ -13,7 +13,7 @@ describe("carousel", () => {
           block_id: "carousel-card-1",
           icon: {
             type: "image",
-            image_url: "https://picsum.photos/36/36",
+            image_url: "https://docs.slack.dev/img/logos/slackbot.png",
             alt_text: "Icon",
           },
           title: {
@@ -28,7 +28,8 @@ describe("carousel", () => {
           },
           hero_image: {
             type: "image",
-            image_url: "https://picsum.photos/400/300",
+            image_url:
+              "https://docs.slack.dev/img/guides/surfaces/app_home_abstract.png",
             alt_text: "Sample hero image",
           },
           body: {
@@ -53,7 +54,7 @@ describe("carousel", () => {
           block_id: "carousel-card-2",
           icon: {
             type: "image",
-            image_url: "https://picsum.photos/36/36",
+            image_url: "https://docs.slack.dev/img/logos/slackbot.png",
             alt_text: "Icon",
           },
           title: {
@@ -68,7 +69,8 @@ describe("carousel", () => {
           },
           hero_image: {
             type: "image",
-            image_url: "https://picsum.photos/400/300",
+            image_url:
+              "https://docs.slack.dev/img/guides/messaging/message-abstract.png",
             alt_text: "Sample hero image",
           },
           body: {
@@ -93,7 +95,7 @@ describe("carousel", () => {
           block_id: "carousel-card-3",
           icon: {
             type: "image",
-            image_url: "https://picsum.photos/36/36",
+            image_url: "https://docs.slack.dev/img/logos/slackbot.png",
             alt_text: "Icon",
           },
           title: {
@@ -108,7 +110,8 @@ describe("carousel", () => {
           },
           hero_image: {
             type: "image",
-            image_url: "https://picsum.photos/400/300",
+            image_url:
+              "https://docs.slack.dev/img/guides/surfaces/modals/modal-abstract.png",
             alt_text: "Sample hero image",
           },
           body: {
