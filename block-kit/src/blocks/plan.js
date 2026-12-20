@@ -38,7 +38,6 @@ export function example01() {
         },
         output: {
           type: "rich_text",
-          block_id: "viMWO",
           elements: [
             {
               type: "rich_text_section",

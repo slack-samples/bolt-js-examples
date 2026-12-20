@@ -67,7 +67,7 @@ describe("data_table", () => {
                 elements: [
                   {
                     type: "text",
-                    text: "Green",
+                    text: "Green ",
                   },
                   {
                     type: "text",

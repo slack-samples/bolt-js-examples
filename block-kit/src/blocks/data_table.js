@@ -75,7 +75,7 @@ export function example01() {
               elements: [
                 {
                   type: "text",
-                  text: "Green",
+                  text: "Green ",
                 },
                 {
                   type: "text",

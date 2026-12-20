@@ -5,6 +5,7 @@ This collections of examples highlights features of a Slack app in the language 
 ## Available demonstrations
 
 - **[AI in Slack](./ai)**: Agent experiences and MCP features in an interactive conversation interface.
+- **[Authentication](./authentication)**: Connect user accounts and act on their behalf from a Slack app.
 - **[Block Kit](./block-kit)**: The framework of visual components arranged to create app layouts.
 - **[Methods](./methods)**: An interface for querying information from and enacting change in a Slack workspace.
 - **[OAuth](./authentication/installing-with-oauth)**: Pass per-install data through the OAuth flow with a signed cookie.
@@ -13,7 +14,7 @@ This collections of examples highlights features of a Slack app in the language 
 
 Install the [Slack MCP and Skills Plugin](https://docs.slack.dev/ai/slack-skills-plugin/) so your coding agent can create, run, and deploy Slack apps, look up Web API methods and scopes, and build Block Kit without guessing.
 
-`.github/workflows/agent-skills.yml` checks daily for updates to the agent skills in `skills-lock.json` and opens a pull request when they change. To let it open pull requests in your own repository, turn on **Allow GitHub Actions to create and approve pull requests** in **Settings > Actions > General**.
+`.github/workflows/agent-skills.yml` checks daily for a new [release](https://github.com/slackapi/slack-skills-plugin/releases) of the agent skills in `skills-lock.json` and opens a pull request when they change. To let it open pull requests in your own repository, turn on **Allow GitHub Actions to create and approve pull requests** in **Settings > Actions > General**.
 
 ### Claude Code
 
