@@ -9,7 +9,7 @@
     "test": "node --test --import ./tests/setup.js"
   },
   "dependencies": {
-    "@slack/bolt": "^5.1.0",
+    "@slack/bolt": "^5.2.1",
     "@slack/types": "^3.6.0",
     "@slack/web-api": "^8.3.0"
   },
