@@ -15,7 +15,8 @@
       "!ai/slackbot-mcp-client/slack-identity",
       "!authentication/standardized-auth",
       "!block-kit",
-      "!methods"
+      "!methods",
+      "!authentication/installing-with-oauth"
     ]
   },
   "formatter": {
